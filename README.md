@@ -16,8 +16,7 @@ Al booking går til Timma (`https://book.timma.dk/reservation/magictouch`).
 
 - `?service=<id>` forvælger en ydelse, så kunden lander direkte på næste trin.
 - Links med `data-book` åbnes i et booking-vindue (iframe) på siden. Uden JavaScript åbnes Timma i en ny fane.
-- Links med `data-barber="Navn"` viser et hint om at vælge den barber. Timma kan ikke forvælge medarbejder via URL.
-- Hvis Google Tag Manager tilføjes, sendes eventet `booking_open` til `dataLayer`.
+- Timma kan ikke forvælge barber via URL. Kunden vælger barber i bookingen.
 
 | Ydelse | Timma service-id |
 | --- | --- |
@@ -32,7 +31,7 @@ Al booking går til Timma (`https://book.timma.dk/reservation/magictouch`).
 
 ## Priser
 
-Priserne står direkte i `index.html` og er hentet fra Timma i december 2026. De opdateres **ikke** automatisk. Ændres en pris i Timma, skal den også rettes her (både "fra"-prisen og prisen pr. barber).
+Priserne står direkte i `index.html` og er hentet fra Timma i december 2026. De opdateres **ikke** automatisk. Ændres en pris i Timma, skal den også rettes her.
 
 ## Filer
 
@@ -41,8 +40,8 @@ index.html
 assets/css/styles.css
 assets/js/main.js
 assets/brand/   logo.svg (farve styres med CSS color), favicon og app-ikoner
-assets/fonts/   Manrope og Fraunces, selv-hostet (SIL Open Font License)
+assets/fonts/   Manrope, selv-hostet (SIL Open Font License)
 assets/img/     WebP i flere størrelser, beskåret fra fotoshoots på Drive
 ```
 
-Billederne er udvalgt fra kundens Drive-mappe (fotoshoot marts og august) og fra det nuværende site. Hakans portræt er fra Timma, Stepans fra det nuværende site, da de ikke findes i Drive-mappen.
+Hero-billedet og AKs portræt er fra kundens fotoshoot i marts (Drive). Hakans portræt er fra Timma og Stepans fra det gamle site, da de ikke findes i Drive-mappen.
