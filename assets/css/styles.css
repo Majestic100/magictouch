@@ -286,11 +286,7 @@ h2 { font-family: var(--font-display); font-weight: 600; font-size: clamp(2rem, 
 .about-media img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--radius); box-shadow: var(--shadow); }
 @media (min-width: 1000px) { .about-media img { aspect-ratio: 4 / 5; } }
 .about-text > p:not(.eyebrow) { margin-top: 1rem; color: var(--muted); font-size: 1.05rem; }
-.values { display: grid; gap: .9rem; margin: 1.8rem 0; }
-.values li { display: grid; gap: .1rem; padding-left: 1rem; border-left: 3px solid var(--brass); }
-.values strong { font-weight: 800; }
-.values span { color: var(--muted); font-size: .96rem; }
-blockquote { margin: 0; padding: 1.4rem 1.5rem; background: var(--cream); border-radius: var(--radius); }
+blockquote { margin: 1.8rem 0 0; padding: 1.4rem 1.5rem; background: var(--cream); border-radius: var(--radius); }
 blockquote p { font-family: var(--font-display); font-style: italic; font-size: 1.15rem; line-height: 1.45; }
 blockquote cite { display: block; margin-top: .7rem; font-style: normal; font-weight: 700; font-size: .9rem; color: var(--muted); }
 
