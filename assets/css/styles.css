@@ -66,6 +66,9 @@ address { font-style: normal; }
 .hero::after { content: ""; position: absolute; inset: 0; z-index: -1; background: rgba(12, 21, 15, .6); }
 .hero h1 { font-size: clamp(2.1rem, 1.5rem + 3vw, 3.6rem); line-height: 1.05; letter-spacing: -.02em; font-weight: 800; max-width: 16ch; }
 .hero p { margin: .8rem 0 1.8rem; font-size: 1.15rem; color: rgba(255, 255, 255, .88); }
+.hero-facts { display: grid; gap: .3rem; margin-top: 1.2rem; font-size: .95rem; color: rgba(255, 255, 255, .88); }
+.hero-facts .is-open { color: #9fe0a8; font-weight: 700; }
+.star { color: var(--gold-hover); }
 
 /* Sections */
 .section { padding: 3.5rem 0; }
@@ -96,10 +99,12 @@ address { font-style: normal; }
 .site-footer { background: var(--green); color: rgba(255, 255, 255, .82); padding: 3rem 0 calc(1.5rem + 76px); }
 @media (min-width: 700px) { .site-footer { padding-bottom: 1.5rem; } }
 .footer-inner { display: grid; gap: 2rem; }
-@media (min-width: 700px) { .footer-inner { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 700px) { .footer-inner { grid-template-columns: repeat(3, 1fr); } }
 .site-footer h2 { margin-bottom: .6rem; font-size: 1.2rem; font-weight: 800; color: #fff; }
 .site-footer p, .site-footer address { margin-bottom: .6rem; }
 .site-footer a { color: #fff; }
+.hours { display: grid; grid-template-columns: auto auto; justify-content: start; gap: .2rem 1.2rem; margin: 0; }
+.hours dd { margin: 0; color: #fff; }
 .footer-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem; margin-top: 2rem; padding-top: 1.2rem; border-top: 1px solid rgba(255, 255, 255, .15); font-size: .85rem; }
 
 /* Mobile booking bar */

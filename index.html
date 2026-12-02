@@ -46,6 +46,11 @@
       "addressCountry": "DK"
     },
     "geo": { "@type": "GeoCoordinates", "latitude": 55.6505669, "longitude": 12.6129391 },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Monday", "opens": "09:30", "closes": "16:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:30", "closes": "18:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:30", "closes": "15:00" }
+    ],
     "sameAs": ["https://www.instagram.com/magictouchcph/", "https://www.facebook.com/Magictouchcph/"],
     "potentialAction": { "@type": "ReserveAction", "target": "https://book.timma.dk/reservation/magictouch" }
   }
@@ -63,6 +68,7 @@
         <a href="#priser">Priser</a>
         <a href="#barbers">Barbers</a>
         <a href="#find-os">Find os</a>
+        <a href="tel:+4571525232">71 52 52 32</a>
       </nav>
       <a class="btn btn-primary btn-sm" href="https://book.timma.dk/reservation/magictouch" data-book target="_blank" rel="noopener">Book tid</a>
     </div>
@@ -78,32 +84,36 @@
         <h1>Barbershop på Amagerbrogade</h1>
         <p>Klipning, skæg og barbering siden 2013.</p>
         <a class="btn btn-primary btn-lg" href="https://book.timma.dk/reservation/magictouch" data-book target="_blank" rel="noopener">Book tid</a>
+        <ul class="hero-facts">
+          <li data-today>Man 9:30-16, tir-fre 9:30-18, lør 9:30-15</li>
+          <li><span class="star" aria-hidden="true">★</span> 4,6 på Google (166 anmeldelser)</li>
+        </ul>
       </div>
     </section>
 
     <section class="section" id="priser" aria-labelledby="prices-title">
       <div class="container narrow">
         <h2 id="prices-title">Priser</h2>
-        <p class="note">Prisen afhænger af barberen. Du ser den endelige pris, når du booker. Hårvask kan tilkøbes for 50 kr.</p>
-
-        <h3>Pakker</h3>
-        <ul class="price-list">
-          <li><span class="svc">Signaturpakke <small>hår &amp; skæg, 60 min</small></span><span class="price">fra 500 kr</span><a class="btn btn-dark btn-sm" href="https://book.timma.dk/reservation/magictouch?service=152" data-book target="_blank" rel="noopener" aria-label="Book Signaturpakke">Book</a></li>
-          <li><span class="svc">VIP-pakke <small>hår, skæg &amp; hårvask, 90 min, kun hos AK</small></span><span class="price">900 kr</span><a class="btn btn-dark btn-sm" href="https://book.timma.dk/reservation/magictouch?service=153" data-book target="_blank" rel="noopener" aria-label="Book VIP-pakke">Book</a></li>
-        </ul>
+        <p class="note">Prisen afhænger af, hvilken barber du vælger. Hårvask kan tilkøbes for 50 kr.</p>
 
         <h3>Hår</h3>
         <ul class="price-list">
-          <li><span class="svc">Herreklip <small>30 min</small></span><span class="price">fra 300 kr</span><a class="btn btn-dark btn-sm" href="https://book.timma.dk/reservation/magictouch?service=202" data-book target="_blank" rel="noopener" aria-label="Book Herreklip">Book</a></li>
-          <li><span class="svc">Klipning, ekstra tid <small>40 min, til langt hår</small></span><span class="price">fra 340 kr</span><a class="btn btn-dark btn-sm" href="https://book.timma.dk/reservation/magictouch?service=204" data-book target="_blank" rel="noopener" aria-label="Book Klipning med ekstra tid">Book</a></li>
-          <li><span class="svc">Børneklip <small>30 min, under 10 år</small></span><span class="price">fra 300 kr</span><a class="btn btn-dark btn-sm" href="https://book.timma.dk/reservation/magictouch?service=205" data-book target="_blank" rel="noopener" aria-label="Book Børneklip">Book</a></li>
+          <li><span class="svc">Herreklip <small>30 min</small></span><span class="price">300-375 kr</span><a class="btn btn-dark btn-sm" href="https://book.timma.dk/reservation/magictouch?service=202" data-book target="_blank" rel="noopener" aria-label="Book Herreklip">Book</a></li>
+          <li><span class="svc">Klipning, ekstra tid <small>40 min, til langt hår</small></span><span class="price">340-425 kr</span><a class="btn btn-dark btn-sm" href="https://book.timma.dk/reservation/magictouch?service=204" data-book target="_blank" rel="noopener" aria-label="Book Klipning med ekstra tid">Book</a></li>
+          <li><span class="svc">Børneklip <small>30 min, under 10 år</small></span><span class="price">300-345 kr</span><a class="btn btn-dark btn-sm" href="https://book.timma.dk/reservation/magictouch?service=205" data-book target="_blank" rel="noopener" aria-label="Book Børneklip">Book</a></li>
         </ul>
 
         <h3>Skæg &amp; barbering</h3>
         <ul class="price-list">
-          <li><span class="svc">Skægtrim <small>30 min</small></span><span class="price">fra 270 kr</span><a class="btn btn-dark btn-sm" href="https://book.timma.dk/reservation/magictouch?service=251" data-book target="_blank" rel="noopener" aria-label="Book Skægtrim">Book</a></li>
-          <li><span class="svc">Barbering med kniv <small>30 min</small></span><span class="price">fra 270 kr</span><a class="btn btn-dark btn-sm" href="https://book.timma.dk/reservation/magictouch?service=252" data-book target="_blank" rel="noopener" aria-label="Book Barbering med kniv">Book</a></li>
-          <li><span class="svc">Hovedbarbering <small>30 min</small></span><span class="price">fra 270 kr</span><a class="btn btn-dark btn-sm" href="https://book.timma.dk/reservation/magictouch?service=253" data-book target="_blank" rel="noopener" aria-label="Book Hovedbarbering">Book</a></li>
+          <li><span class="svc">Skægtrim <small>30 min</small></span><span class="price">270-330 kr</span><a class="btn btn-dark btn-sm" href="https://book.timma.dk/reservation/magictouch?service=251" data-book target="_blank" rel="noopener" aria-label="Book Skægtrim">Book</a></li>
+          <li><span class="svc">Barbering med kniv <small>30 min</small></span><span class="price">270-330 kr</span><a class="btn btn-dark btn-sm" href="https://book.timma.dk/reservation/magictouch?service=252" data-book target="_blank" rel="noopener" aria-label="Book Barbering med kniv">Book</a></li>
+          <li><span class="svc">Hovedbarbering <small>30 min</small></span><span class="price">270-330 kr</span><a class="btn btn-dark btn-sm" href="https://book.timma.dk/reservation/magictouch?service=253" data-book target="_blank" rel="noopener" aria-label="Book Hovedbarbering">Book</a></li>
+        </ul>
+
+        <h3>Pakker</h3>
+        <ul class="price-list">
+          <li><span class="svc">Signaturpakke <small>hår &amp; skæg, 60 min</small></span><span class="price">500-620 kr</span><a class="btn btn-dark btn-sm" href="https://book.timma.dk/reservation/magictouch?service=152" data-book target="_blank" rel="noopener" aria-label="Book Signaturpakke">Book</a></li>
+          <li><span class="svc">VIP-pakke <small>hår, skæg &amp; hårvask, 90 min, kun hos AK</small></span><span class="price">900 kr</span><a class="btn btn-dark btn-sm" href="https://book.timma.dk/reservation/magictouch?service=153" data-book target="_blank" rel="noopener" aria-label="Book VIP-pakke">Book</a></li>
         </ul>
       </div>
     </section>
@@ -139,6 +149,15 @@
         <h2>Find os</h2>
         <address>Amagerbrogade 197, st. tv.<br>2300 København S</address>
         <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Magic+Touch+Amagerbrogade+197+2300+K%C3%B8benhavn" target="_blank" rel="noopener">Vis på kort</a></p>
+      </div>
+      <div>
+        <h2>Åbningstider</h2>
+        <dl class="hours">
+          <dt>Mandag</dt><dd>9:30-16</dd>
+          <dt>Tirsdag-fredag</dt><dd>9:30-18</dd>
+          <dt>Lørdag</dt><dd>9:30-15</dd>
+          <dt>Søndag</dt><dd>Lukket</dd>
+        </dl>
       </div>
       <div>
         <h2>Kontakt</h2>
