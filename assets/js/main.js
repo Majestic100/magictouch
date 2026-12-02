@@ -7,12 +7,20 @@
   var mobileBar = document.querySelector('[data-mobile-bar]');
   var hero = document.querySelector('.hero');
 
-  // Header: transparent over the hero, solid after scrolling. Mobile bar: shown once the hero is out of view.
+  // Header: transparent over the hero, solid after scrolling. Hides while scrolling down, comes back on the way up.
+  // Mobile bar: shown once the hero is out of view.
+  var lastY = window.scrollY;
   function onScroll() {
     var y = window.scrollY;
+    var dy = y - lastY;
     header.classList.toggle('is-solid', y > 40);
+    if (y < header.offsetHeight || header.classList.contains('menu-open')) header.classList.remove('is-hidden');
+    else if (dy > 6) header.classList.add('is-hidden');
+    else if (dy < -6) header.classList.remove('is-hidden');
+    if (Math.abs(dy) > 6 || y < header.offsetHeight) lastY = y;
     if (mobileBar && hero) mobileBar.classList.toggle('is-visible', y > hero.offsetHeight * 0.6);
   }
+  header.addEventListener('focusin', function () { header.classList.remove('is-hidden'); });
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 

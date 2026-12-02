@@ -63,7 +63,7 @@ address { font-style: normal; }
 figure { margin: 0; }
 button { font: inherit; }
 
-.container { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); }
+.container { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: max(var(--gutter), env(safe-area-inset-left)) max(var(--gutter), env(safe-area-inset-right)); }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 .muted { color: var(--muted); }
 .icon { width: 1.15em; height: 1.15em; flex: none; }
@@ -109,10 +109,14 @@ h2 { font-family: var(--font-display); font-weight: 600; font-size: clamp(2rem, 
 
 /* ---------- Header ---------- */
 .site-header {
-  position: fixed; inset: 0 0 auto; z-index: 50; height: var(--header-h);
+  position: fixed; inset: 0 0 auto; z-index: 50;
+  /* Reach up behind the iPhone status bar so no page content shows in a gap above the header */
+  padding-top: env(safe-area-inset-top); height: calc(var(--header-h) + env(safe-area-inset-top));
   color: var(--cream);
-  transition: background-color .25s, box-shadow .25s;
+  transition: transform .3s ease, background-color .25s, box-shadow .25s;
 }
+.site-header.is-hidden { transform: translateY(-100%); box-shadow: none; }
+@media (prefers-reduced-motion: reduce) { .site-header { transition: none; } }
 .site-header.is-solid, .site-header.menu-open { background: var(--green-900); box-shadow: 0 1px 0 var(--line-light); }
 .header-inner { height: 100%; display: flex; align-items: center; gap: 1rem; }
 .brand { display: inline-flex; color: var(--cream); margin-right: auto; }
@@ -121,7 +125,7 @@ h2 { font-family: var(--font-display); font-weight: 600; font-size: clamp(2rem, 
 @media (min-width: 700px) { .site-header .logo { width: 180px; } }
 
 .main-nav {
-  position: fixed; inset: var(--header-h) 0 auto; padding: 1rem var(--gutter) 1.6rem;
+  position: fixed; inset: calc(var(--header-h) + env(safe-area-inset-top)) 0 auto; padding: 1rem var(--gutter) 1.6rem;
   background: var(--green-900); border-top: 1px solid var(--line-light);
   display: none;
 }
@@ -157,7 +161,7 @@ h2 { font-family: var(--font-display); font-weight: 600; font-size: clamp(2rem, 
   position: relative; isolation: isolate;
   min-height: min(92svh, 860px);
   display: flex; align-items: flex-end;
-  padding: calc(var(--header-h) + 3rem) 0 3rem;
+  padding: calc(var(--header-h) + env(safe-area-inset-top) + 3rem) 0 3rem;
   color: var(--cream); background: var(--green-950);
 }
 .hero-media, .hero-media img { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -2; }
