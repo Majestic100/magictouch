@@ -35,7 +35,7 @@ Priserne står direkte i `index.html` og er hentet fra Timma i december 2026. De
 
 ## Åbningstider og Google-rating
 
-Også statiske. Åbningstider står tre steder, som skal holdes ens: footeren og JSON-LD i `index.html`, og `HOURS` i `assets/js/main.js` (bruges til "Åbent nu til 18" i toppen). Google-ratingen (4,6, 166 anmeldelser, december 2026) skal opdateres i hånden.
+Også statiske. Åbningstider står tre steder, som skal holdes ens: "Find os" og JSON-LD i `index.html`, og `HOURS` i `assets/js/main.js` (bruges til "Åbent nu til 18" i toppen). Google-ratingen (4,6, 166 anmeldelser, december 2026) skal opdateres i hånden.
 
 ## Filer
 
