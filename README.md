@@ -1,6 +1,6 @@
 # Magic Touch, ny hjemmeside
 
-Redesign af [magict.dk](https://magict.dk/) med fokus på booking. Statisk site (HTML, CSS, lidt JS), intet build-step.
+Redesign af [magict.dk](https://magict.dk/) med fokus på booking. Statisk site (HTML, CSS, lidt JS), intet build-step og ingen WordPress.
 
 ## Kør lokalt
 
@@ -8,7 +8,7 @@ Redesign af [magict.dk](https://magict.dk/) med fokus på booking. Statisk site 
 python3 -m http.server 8000
 ```
 
-Åbn http://localhost:8000. Siden skal serveres over http, ikke åbnes som fil: logoet hentes via `<use href="assets/brand/logo.svg#mark">`, og det blokerer browsere på `file://`.
+Åbn http://localhost:8000. Siden kan også åbnes direkte som fil.
 
 ## Booking
 
