@@ -75,6 +75,7 @@
         <ul>
           <li><a href="#priser">Ydelser &amp; priser</a></li>
           <li><a href="#barbers">Barbers</a></li>
+          <li><a href="#om-os">Om os</a></li>
           <li><a href="#find-os">Find os</a></li>
         </ul>
         <a class="nav-phone" href="tel:+4571525232">
@@ -120,7 +121,6 @@
       <div class="container">
         <div class="section-head">
           <h2 id="quick-title">Hvad skal du have lavet?</h2>
-          <p>Tryk på en ydelse, så åbner bookingen med den valgt på forhånd. Barber og tidspunkt vælger du bagefter.</p>
         </div>
         <ul class="quick-grid">
           <li>
@@ -128,8 +128,7 @@
               <img src="assets/img/svc-haircut-600.webp" srcset="assets/img/svc-haircut-600.webp 600w, assets/img/svc-haircut-900.webp 900w" sizes="(min-width: 1000px) 280px, 50vw" alt="" loading="lazy" width="600" height="750">
               <span class="quick-body">
                 <span class="quick-name">Herreklip</span>
-                <span class="quick-meta">30 min · fra 300 kr</span>
-                <span class="quick-cta">Book <span aria-hidden="true">→</span></span>
+                <span class="quick-meta">fra 300 kr</span>
               </span>
             </a>
           </li>
@@ -138,8 +137,7 @@
               <img src="assets/img/svc-package-600.webp" srcset="assets/img/svc-package-600.webp 600w, assets/img/svc-package-900.webp 900w" sizes="(min-width: 1000px) 280px, 50vw" alt="" loading="lazy" width="600" height="750">
               <span class="quick-body">
                 <span class="quick-name">Hår &amp; skæg</span>
-                <span class="quick-meta">60 min · fra 500 kr</span>
-                <span class="quick-cta">Book <span aria-hidden="true">→</span></span>
+                <span class="quick-meta">fra 500 kr</span>
               </span>
             </a>
           </li>
@@ -148,8 +146,7 @@
               <img src="assets/img/svc-beard-600.webp" srcset="assets/img/svc-beard-600.webp 600w, assets/img/svc-beard-900.webp 900w" sizes="(min-width: 1000px) 280px, 50vw" alt="" loading="lazy" width="600" height="750">
               <span class="quick-body">
                 <span class="quick-name">Skægtrim</span>
-                <span class="quick-meta">30 min · fra 270 kr</span>
-                <span class="quick-cta">Book <span aria-hidden="true">→</span></span>
+                <span class="quick-meta">fra 270 kr</span>
               </span>
             </a>
           </li>
@@ -158,8 +155,7 @@
               <img src="assets/img/svc-shave-600.webp" srcset="assets/img/svc-shave-600.webp 600w, assets/img/svc-shave-900.webp 900w" sizes="(min-width: 1000px) 280px, 50vw" alt="" loading="lazy" width="600" height="750">
               <span class="quick-body">
                 <span class="quick-name">Barbering med kniv</span>
-                <span class="quick-meta">30 min · fra 270 kr</span>
-                <span class="quick-cta">Book <span aria-hidden="true">→</span></span>
+                <span class="quick-meta">fra 270 kr</span>
               </span>
             </a>
           </li>
@@ -169,146 +165,58 @@
 
     <!-- PRICES -->
     <section class="prices" id="priser" aria-labelledby="prices-title">
-      <div class="container prices-layout">
-        <div class="prices-intro">
-          <p class="eyebrow">Ydelser &amp; priser</p>
-          <h2 id="prices-title">Se prisen, før du booker</h2>
-          <p>Prisen afhænger af, hvilken barber du vælger. Under hver ydelse står prisen hos hver af dem.</p>
-
-          <p class="addons"><strong>Tilkøb i bookingen:</strong> hårvask 50 kr og voks af næse &amp; ører fra 50 kr.</p>
-        </div>
-
-        <div class="price-groups">
-          <div class="price-group">
-            <h3>Hårklipning</h3>
-            <ul class="price-list">
-              <li class="price-item">
-                <div class="price-main">
-                  <div class="price-text">
-                    <h4>Herreklip</h4>
-                    <p>Klipning uden hårvask. Kom gerne med rent hår uden produkt.</p>
-                    <p class="per-barber"><span>Stepan 300 kr</span><span>Hakan 345 kr</span><span>AK 375 kr</span></p>
-                  </div>
-                  <div class="price-side">
-                    <span class="price"><small>fra</small> 300 kr</span>
-                    <span class="duration">30 min</span>
-                    <a class="btn btn-dark btn-sm" href="https://book.timma.dk/reservation/magictouch?service=202" data-book target="_blank" rel="noopener" aria-label="Book Herreklip">Book</a>
-                  </div>
-                </div>
+      <div class="container prices-wrap">
+        <h2 id="prices-title">Ydelser &amp; priser</h2>
+          <h3>Hårklipning</h3>
+          <ul class="price-list">
+              <li>
+                <span class="svc">Herreklip <small>30 min</small></span>
+                <span class="price">300-375 kr</span>
+                <a class="btn btn-dark btn-sm" href="https://book.timma.dk/reservation/magictouch?service=202" data-book target="_blank" rel="noopener" aria-label="Book Herreklip">Book</a>
               </li>
-              <li class="price-item">
-                <div class="price-main">
-                  <div class="price-text">
-                    <h4>Klipning med ekstra tid</h4>
-                    <p>Til længere hår, større ændringer eller mere krævende klipninger.</p>
-                    <p class="per-barber"><span>Stepan 340 kr</span><span>Hakan 390 kr</span><span>AK 425 kr</span></p>
-                  </div>
-                  <div class="price-side">
-                    <span class="price"><small>fra</small> 340 kr</span>
-                    <span class="duration">40 min</span>
-                    <a class="btn btn-dark btn-sm" href="https://book.timma.dk/reservation/magictouch?service=204" data-book target="_blank" rel="noopener" aria-label="Book Klipning med ekstra tid">Book</a>
-                  </div>
-                </div>
+              <li>
+                <span class="svc">Klipning med ekstra tid <small>40 min, til langt hår</small></span>
+                <span class="price">340-425 kr</span>
+                <a class="btn btn-dark btn-sm" href="https://book.timma.dk/reservation/magictouch?service=204" data-book target="_blank" rel="noopener" aria-label="Book Klipning med ekstra tid">Book</a>
               </li>
-              <li class="price-item">
-                <div class="price-main">
-                  <div class="price-text">
-                    <h4>Børneklip <span class="muted">· under 10 år</span></h4>
-                    <p>Børneklip med fokus på form og finish.</p>
-                    <p class="per-barber"><span>Stepan 300 kr</span><span>Hakan 345 kr</span></p>
-                  </div>
-                  <div class="price-side">
-                    <span class="price"><small>fra</small> 300 kr</span>
-                    <span class="duration">30 min</span>
-                    <a class="btn btn-dark btn-sm" href="https://book.timma.dk/reservation/magictouch?service=205" data-book target="_blank" rel="noopener" aria-label="Book Børneklip">Book</a>
-                  </div>
-                </div>
+              <li>
+                <span class="svc">Børneklip <small>30 min, under 10 år</small></span>
+                <span class="price">300-345 kr</span>
+                <a class="btn btn-dark btn-sm" href="https://book.timma.dk/reservation/magictouch?service=205" data-book target="_blank" rel="noopener" aria-label="Book Børneklip">Book</a>
               </li>
-            </ul>
-          </div>
-
-          <div class="price-group">
-            <h3>Skæg &amp; barbering</h3>
-            <ul class="price-list">
-              <li class="price-item">
-                <div class="price-main">
-                  <div class="price-text">
-                    <h4>Skægtrim</h4>
-                    <p>Præcis trimning og formgivning af skæg med skarpe kanter og afsluttende pleje.</p>
-                    <p class="per-barber"><span>Stepan 270 kr</span><span>Hakan 300 kr</span><span>AK 330 kr</span></p>
-                  </div>
-                  <div class="price-side">
-                    <span class="price"><small>fra</small> 270 kr</span>
-                    <span class="duration">30 min</span>
-                    <a class="btn btn-dark btn-sm" href="https://book.timma.dk/reservation/magictouch?service=251" data-book target="_blank" rel="noopener" aria-label="Book Skægtrim">Book</a>
-                  </div>
-                </div>
+          </ul>
+          <h3>Skæg &amp; barbering</h3>
+          <ul class="price-list">
+              <li>
+                <span class="svc">Skægtrim <small>30 min</small></span>
+                <span class="price">270-330 kr</span>
+                <a class="btn btn-dark btn-sm" href="https://book.timma.dk/reservation/magictouch?service=251" data-book target="_blank" rel="noopener" aria-label="Book Skægtrim">Book</a>
               </li>
-              <li class="price-item">
-                <div class="price-main">
-                  <div class="price-text">
-                    <h4>Barbering med kniv</h4>
-                    <p>Klassisk glat barbering med varmt håndklæde og ragekniv. Afsluttes med koldt omslag og pleje.</p>
-                    <p class="per-barber"><span>Stepan 270 kr</span><span>Hakan 300 kr</span><span>AK 330 kr</span></p>
-                  </div>
-                  <div class="price-side">
-                    <span class="price"><small>fra</small> 270 kr</span>
-                    <span class="duration">30 min</span>
-                    <a class="btn btn-dark btn-sm" href="https://book.timma.dk/reservation/magictouch?service=252" data-book target="_blank" rel="noopener" aria-label="Book Barbering med kniv">Book</a>
-                  </div>
-                </div>
+              <li>
+                <span class="svc">Barbering med kniv <small>30 min</small></span>
+                <span class="price">270-330 kr</span>
+                <a class="btn btn-dark btn-sm" href="https://book.timma.dk/reservation/magictouch?service=252" data-book target="_blank" rel="noopener" aria-label="Book Barbering med kniv">Book</a>
               </li>
-              <li class="price-item">
-                <div class="price-main">
-                  <div class="price-text">
-                    <h4>Hovedbarbering</h4>
-                    <p>Klassisk hovedbarbering med blad. Afsluttes med varmt håndklæde, koldt omslag og pleje.</p>
-                    <p class="per-barber"><span>Stepan 270 kr</span><span>Hakan 300 kr</span><span>AK 330 kr</span></p>
-                  </div>
-                  <div class="price-side">
-                    <span class="price"><small>fra</small> 270 kr</span>
-                    <span class="duration">30 min</span>
-                    <a class="btn btn-dark btn-sm" href="https://book.timma.dk/reservation/magictouch?service=253" data-book target="_blank" rel="noopener" aria-label="Book Hovedbarbering">Book</a>
-                  </div>
-                </div>
+              <li>
+                <span class="svc">Hovedbarbering <small>30 min</small></span>
+                <span class="price">270-330 kr</span>
+                <a class="btn btn-dark btn-sm" href="https://book.timma.dk/reservation/magictouch?service=253" data-book target="_blank" rel="noopener" aria-label="Book Hovedbarbering">Book</a>
               </li>
-            </ul>
-          </div>
-
-          <div class="price-group">
-            <h3>Pakker</h3>
-            <ul class="price-list">
-              <li class="price-item">
-                <div class="price-main">
-                  <div class="price-text">
-                    <h4>Signaturpakke <span class="muted">· hår &amp; skæg</span></h4>
-                    <p>Klipning og skægtrim eller barbering med fokus på form og finish.</p>
-                    <p class="per-barber"><span>Stepan 500 kr</span><span>Hakan 560 kr</span><span>AK 620 kr</span></p>
-                  </div>
-                  <div class="price-side">
-                    <span class="price"><small>fra</small> 500 kr</span>
-                    <span class="duration">60 min</span>
-                    <a class="btn btn-dark btn-sm" href="https://book.timma.dk/reservation/magictouch?service=152" data-book target="_blank" rel="noopener" aria-label="Book Signaturpakke">Book</a>
-                  </div>
-                </div>
+          </ul>
+          <h3>Pakker</h3>
+          <ul class="price-list">
+              <li>
+                <span class="svc">Signaturpakke <small>hår &amp; skæg, 60 min</small></span>
+                <span class="price">500-620 kr</span>
+                <a class="btn btn-dark btn-sm" href="https://book.timma.dk/reservation/magictouch?service=152" data-book target="_blank" rel="noopener" aria-label="Book Signaturpakke">Book</a>
               </li>
-              <li class="price-item price-item-featured">
-                <div class="price-main">
-                  <div class="price-text">
-                    <h4>VIP-pakke <span class="muted">· hår &amp; skæg</span></h4>
-                    <p>Klipning, skægtrim eller barbering og hårvask. Den fulde oplevelse med maske, ekstra forkælelse og luksusdetaljer.</p>
-                    <p class="per-barber"><span>Kun hos AK</span></p>
-                  </div>
-                  <div class="price-side">
-                    <span class="price">900 kr</span>
-                    <span class="duration">90 min</span>
-                    <a class="btn btn-dark btn-sm" href="https://book.timma.dk/reservation/magictouch?service=153" data-book target="_blank" rel="noopener" aria-label="Book VIP-pakke">Book</a>
-                  </div>
-                </div>
+              <li>
+                <span class="svc">VIP-pakke <small>hår, skæg &amp; hårvask, 90 min, kun hos AK</small></span>
+                <span class="price">900 kr</span>
+                <a class="btn btn-dark btn-sm" href="https://book.timma.dk/reservation/magictouch?service=153" data-book target="_blank" rel="noopener" aria-label="Book VIP-pakke">Book</a>
               </li>
-            </ul>
-          </div>
-        </div>
+          </ul>
+        <p class="prices-foot">Prisen afhænger af, hvilken barber du vælger. Hårvask kan tilkøbes for 50 kr.</p>
       </div>
     </section>
 
@@ -316,38 +224,30 @@
     <section class="barbers" id="barbers" aria-labelledby="barbers-title">
       <div class="container">
         <div class="section-head section-head-light">
-          <p class="eyebrow">Mød holdet</p>
           <h2 id="barbers-title">Vælg din barber</h2>
-          <p>Du vælger barber i bookingen. Vælg “Enhver”, hvis du bare vil have den første ledige tid.</p>
         </div>
         <ul class="barber-grid">
           <li class="barber-card">
             <img src="assets/img/barber-ak-600.webp" srcset="assets/img/barber-ak-600.webp 600w, assets/img/barber-ak-900.webp 900w" sizes="(min-width: 1000px) 360px, (min-width: 700px) 45vw, 100vw" alt="AK, grundlægger af Magic Touch, i forklæde ved vinduet i salonen" loading="lazy" width="600" height="750">
             <div class="barber-body">
-              <p class="barber-role">Founder &amp; Master Barber</p>
               <h3>AK</h3>
-              <p>Over 17 års erfaring. Kendt for skarpe fades og præcis skægformning. Som indehaver holder han øje med, at kvaliteten er den samme, uanset hvem du sidder hos.</p>
-              <p class="barber-price">Herreklip 375 kr · Den eneste med VIP-pakken</p>
+              <p>Grundlæggeren. Over 17 års erfaring med fades og skæg.</p>
               <a class="btn btn-light btn-block" href="https://book.timma.dk/reservation/magictouch" data-book data-barber="AK" target="_blank" rel="noopener">Book tid hos AK</a>
             </div>
           </li>
           <li class="barber-card">
             <img src="assets/img/barber-hakan-600.webp" srcset="assets/img/barber-hakan-600.webp 600w, assets/img/barber-hakan-720.webp 720w" sizes="(min-width: 1000px) 360px, (min-width: 700px) 45vw, 100vw" alt="Hakan i kasket og forklæde foran murstensvæggen i salonen" loading="lazy" width="600" height="750">
             <div class="barber-body">
-              <p class="barber-role">Senior Barber</p>
               <h3>Hakan</h3>
-              <p>Over 10 års erfaring. Kendt for rene fades og præcise overgange, og han siger ærligt, hvis en frisure ikke vil klæde dig.</p>
-              <p class="barber-price">Herreklip 345 kr</p>
+              <p>Over 10 års erfaring. Rene fades og præcise overgange.</p>
               <a class="btn btn-light btn-block" href="https://book.timma.dk/reservation/magictouch" data-book data-barber="Hakan" target="_blank" rel="noopener">Book tid hos Hakan</a>
             </div>
           </li>
           <li class="barber-card">
             <img src="assets/img/barber-stepan-600.webp" srcset="assets/img/barber-stepan-600.webp 600w, assets/img/barber-stepan-900.webp 900w" sizes="(min-width: 1000px) 360px, (min-width: 700px) 45vw, 100vw" alt="Stepan i sort Magic Touch-skjorte med en trimmer i hånden" loading="lazy" width="600" height="750">
             <div class="barber-body">
-              <p class="barber-role">Barber</p>
               <h3>Stepan</h3>
-              <p>Holdets nyeste barber, oprindeligt fra Ukraine. Særligt stærk i rene overgange og moderne herreklip.</p>
-              <p class="barber-price">Herreklip 300 kr · Taler engelsk, ukrainsk, russisk og polsk</p>
+              <p>Moderne herreklip. Taler også engelsk, ukrainsk, russisk og polsk.</p>
               <a class="btn btn-light btn-block" href="https://book.timma.dk/reservation/magictouch" data-book data-barber="Stepan" target="_blank" rel="noopener">Book tid hos Stepan</a>
             </div>
           </li>
@@ -357,13 +257,25 @@
 
 
 
+    <!-- ABOUT -->
+    <section class="about" id="om-os" aria-labelledby="about-title">
+      <div class="container about-layout">
+        <figure class="about-media">
+          <img src="assets/img/shop-interior-900.webp" srcset="assets/img/shop-interior-900.webp 900w, assets/img/shop-interior-1600.webp 1600w" sizes="(min-width: 1000px) 560px, 100vw" alt="Salonen med grønne barberstole, murstensvægge og et gammelt bornholmerur" loading="lazy" width="900" height="600">
+        </figure>
+        <div class="about-text">
+          <h2 id="about-title">Om os</h2>
+          <p>Magic Touch åbnede på Amagerbrogade i 2013. I dag er vi tre barbere, der klipper fades, trimmer skæg og barberer med kniv.</p>
+          <p>Book online, eller kig forbi og spørg, om der er en ledig stol.</p>
+        </div>
+      </div>
+    </section>
+
     <!-- FAQ + POLICY -->
     <section class="faq" id="faq" aria-labelledby="faq-title">
       <div class="container faq-layout">
         <div>
-          <p class="eyebrow">Godt at vide</p>
           <h2 id="faq-title">Før du booker</h2>
-          <p>Kan du ikke finde svaret? Ring på <a href="tel:+4571525232">71 52 52 32</a>.</p>
         </div>
         <div class="faq-list">
           <details>
@@ -394,8 +306,7 @@
     <section class="find" id="find-os" aria-labelledby="find-title">
       <div class="container find-layout">
         <div class="find-text">
-          <p class="eyebrow">Find os</p>
-          <h2 id="find-title">Amagerbrogade 197</h2>
+          <h2 id="find-title">Find os</h2>
           <address>
             Magic Touch<br>
             Amagerbrogade 197, st. tv.<br>
@@ -437,6 +348,7 @@
         <ul>
           <li><a href="#priser">Ydelser &amp; priser</a></li>
           <li><a href="#barbers">Barbers</a></li>
+          <li><a href="#om-os">Om os</a></li>
           <li><a href="#afbud" data-open-details>Afbudspolitik</a></li>
           <li><a href="https://book.timma.dk/dataprotection/magictouch" target="_blank" rel="noopener">Privatlivspolitik</a></li>
         </ul>
