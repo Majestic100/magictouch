@@ -31,7 +31,7 @@ Al booking går til Timma (`https://book.timma.dk/reservation/magictouch`).
 
 ## Priser
 
-Priserne står direkte i `index.html` og er hentet fra Timma i december 2026. De opdateres **ikke** automatisk. Ændres en pris i Timma, skal den også rettes her.
+Fra-priserne på de fire ydelseskort står direkte i `index.html` og er hentet fra Timma i december 2026. De opdateres **ikke** automatisk. Ændres en pris i Timma, skal den også rettes her.
 
 ## Åbningstider og Google-rating
 
