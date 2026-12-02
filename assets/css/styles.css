@@ -159,7 +159,7 @@ h2 { font-family: var(--font-display); font-weight: 600; font-size: clamp(2rem, 
 /* ---------- Hero ---------- */
 .hero {
   position: relative; isolation: isolate;
-  min-height: min(92svh, 860px);
+  min-height: 100svh;  /* phones: fill the screen */
   display: flex; align-items: flex-end;
   padding: calc(var(--header-h) + env(safe-area-inset-top) + 3rem) 0 3rem;
   color: var(--cream); background: var(--green-950);
@@ -169,11 +169,11 @@ h2 { font-family: var(--font-display); font-weight: 600; font-size: clamp(2rem, 
 .hero::after {
   content: ""; position: absolute; inset: 0; z-index: -1;
   background:
-    linear-gradient(180deg, rgba(12,21,15,.8) 0%, rgba(12,21,15,0) 20%),
-    linear-gradient(0deg, rgba(12,21,15,.97) 10%, rgba(12,21,15,.72) 55%, rgba(12,21,15,.45) 100%);
+    linear-gradient(180deg, rgba(12,21,15,.65) 0%, rgba(12,21,15,0) 18%),
+    linear-gradient(0deg, rgba(12,21,15,.85) 0%, rgba(12,21,15,.6) 40%, rgba(12,21,15,.3) 70%, rgba(12,21,15,.3) 100%);
 }
 @media (min-width: 900px) {
-  .hero { align-items: center; padding-bottom: 5rem; }
+  .hero { min-height: min(92svh, 860px); align-items: center; padding-bottom: 5rem; }
   .hero::after {
     background:
       linear-gradient(180deg, rgba(12,21,15,.7) 0%, rgba(12,21,15,0) 20%),
@@ -185,6 +185,7 @@ h2 { font-family: var(--font-display); font-weight: 600; font-size: clamp(2rem, 
   font-family: var(--font-display); font-weight: 600;
   font-size: clamp(2.5rem, 1.6rem + 4.4vw, 4.75rem); letter-spacing: -.02em; line-height: 1.02;
   max-width: 14ch;
+  text-shadow: 0 2px 18px rgba(0, 0, 0, .35);
 }
 .hero h1 em { font-style: italic; color: var(--brass-strong); font-weight: 500; }
 .hero .lead { margin-top: 1.3rem; max-width: 34rem; font-size: clamp(1.02rem, .95rem + .3vw, 1.15rem); color: rgba(243,237,227,.88); }
