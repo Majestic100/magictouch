@@ -24,8 +24,8 @@
 
   <link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" as="image" href="assets/img/hero-mobile-900.webp" media="(max-width: 699px)">
-  <link rel="preload" as="image" href="assets/img/hero-1600.webp" imagesrcset="assets/img/hero-960.webp 960w, assets/img/hero-1600.webp 1600w, assets/img/hero-2400.webp 2400w" imagesizes="100vw" media="(min-width: 700px)">
+  <link rel="preload" as="image" href="assets/img/hero-poster-mobile.webp" media="(max-width: 699px)">
+  <link rel="preload" as="image" href="assets/img/hero-poster.webp" media="(min-width: 700px)">
   <link rel="preconnect" href="https://book.timma.dk">
   <link rel="stylesheet" href="assets/css/styles.css">
 
@@ -97,10 +97,14 @@
   <main id="main">
     <!-- HERO -->
     <section class="hero" id="top">
-      <picture class="hero-media">
-        <source media="(max-width: 699px)" srcset="assets/img/hero-mobile-600.webp 600w, assets/img/hero-mobile-900.webp 900w" sizes="100vw">
-        <img src="assets/img/hero-1600.webp" srcset="assets/img/hero-960.webp 960w, assets/img/hero-1600.webp 1600w, assets/img/hero-2400.webp 2400w" sizes="100vw" alt="Barber føntørrer en kundes hår i Magic Touchs barbershop med murstensvægge og mørkt træ" fetchpriority="high">
-      </picture>
+      <div class="hero-media">
+        <picture>
+          <source media="(max-width: 699px)" srcset="assets/img/hero-poster-mobile.webp">
+          <img src="assets/img/hero-poster.webp" alt="Magic Touchs grønne facade på Amagerbrogade" fetchpriority="high">
+        </picture>
+        <!-- Lydløs baggrundsvideo. main.js vælger mobil- eller desktopversion og starter den. -->
+        <video data-hero-video data-src-mobile="assets/video/hero-mobile.mp4" data-src-desktop="assets/video/hero-1080.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+      </div>
       <div class="container hero-content">
         <h1>It’s not just a cut.<br><em>It’s the Magic Touch.</em></h1>
         <div class="hero-ctas">

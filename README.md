@@ -48,4 +48,4 @@ assets/fonts/   Manrope, selv-hostet (SIL Open Font License)
 assets/img/     WebP i flere størrelser, beskåret fra fotoshoots på Drive
 ```
 
-Hero-billedet og AKs portræt er fra kundens fotoshoot i marts (Drive). Hakans portræt er fra Timma og Stepans fra det gamle site, da de ikke findes i Drive-mappen.
+Hero-videoen er klippet fra MAGICTOUCH_B-ROLL (Drive) til 13 sek. uden lyd: `assets/video/hero-1080.mp4` (desktop) og `hero-mobile.mp4` (9:16). Posterbillederne er første frame og vises, indtil videoen spiller, og altid ved "reducer bevægelse" eller datasparetilstand. AKs portræt er fra kundens fotoshoot i marts (Drive). Hakans portræt er fra Timma og Stepans fra det gamle site, da de ikke findes i Drive-mappen.

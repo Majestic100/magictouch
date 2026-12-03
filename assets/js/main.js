@@ -72,6 +72,22 @@
   var year = document.querySelector('[data-year]');
   if (year) year.textContent = new Date().getFullYear();
 
+  /* ---------- Hero background video ----------
+     Loads only when motion is allowed and the visitor is not saving data.
+     The poster image stays visible until the video actually plays. */
+  var heroVideo = document.querySelector('[data-hero-video]');
+  if (heroVideo) {
+    var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var saveData = navigator.connection && navigator.connection.saveData;
+    if (!reduceMotion && !saveData) {
+      var mobile = window.matchMedia('(max-width: 699px)').matches;
+      heroVideo.src = heroVideo.getAttribute(mobile ? 'data-src-mobile' : 'data-src-desktop');
+      heroVideo.addEventListener('playing', function () { heroVideo.classList.add('is-playing'); });
+      var p = heroVideo.play();
+      if (p && p.catch) p.catch(function () { /* autoplay blocked (e.g. iOS low power mode): poster stays */ });
+    }
+  }
+
   // Booking dialog: keeps visitors on the site. Falls back to the normal link if <dialog> is unsupported.
   var dialog = document.getElementById('booking');
   if (!dialog || typeof dialog.showModal !== 'function') return;
@@ -123,4 +139,5 @@
     document.documentElement.classList.remove('booking-open');
     if (lastTrigger) lastTrigger.focus();
   });
+
 })();
