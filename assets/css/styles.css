@@ -190,8 +190,9 @@ h2 { font-family: var(--font-display); font-weight: 600; font-size: clamp(2rem, 
 .hero-content { max-width: var(--container); }
 .hero h1 {
   font-family: var(--font-display); font-weight: 600;
-  font-size: clamp(2.5rem, 1.6rem + 4.4vw, 4.75rem); letter-spacing: -.02em; line-height: 1.02;
-  max-width: 14ch;
+  /* Always two lines: the longer line is ~9em wide at phone sizes (Fraunces widens at small optical sizes), so cap the size to what fits the screen */
+  font-size: min(clamp(2.5rem, 1.6rem + 4.4vw, 4.75rem), calc((100vw - 2 * var(--gutter)) / 9.3));
+  letter-spacing: -.02em; line-height: 1.02; white-space: nowrap;
   text-shadow: 0 2px 18px rgba(0, 0, 0, .35);
 }
 .hero h1 em { font-style: italic; color: #fff; font-weight: 500; }
